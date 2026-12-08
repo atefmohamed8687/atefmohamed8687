@@ -1,16 +1,16 @@
-## Hi there 👋
+![Atef Mohamed — Cybersecurity, SOC and Blue Team](./banner.png)
 
-<!--
-**atefmohamed8687/atefmohamed8687** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student learning how to investigate security alerts. My favorite question is **what actually happened between these two devices?**
 
-Here are some ideas to get you started:
+In one forensics CTF, I used **Wireshark** to follow a Bluetooth file transfer. I pieced together the OBEX payload, recovered a 7z archive, and decoded the bytes that revealed the flag.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I practice
+
+- **SOC investigations** · Trace failed logins, compare source IPs, and decide when an alert needs escalation.
+- **Digital forensics** · Reconstruct file transfers from packet captures and examine Windows Registry artifacts.
+
+### Selected projects
+
+[**IoT Cyber Security Lab**](https://github.com/atefmohamed8687/IoT-Cyber-Security-Lab) · My IoT security lab, packaged as a ZIP for local exploration.
+
+[**MindPole**](https://github.com/atefmohamed8687/MindPole) · Our team compared four CartPole controllers to see how curiosity and selective memory affect learning. [Watch the demo](https://github.com/atefmohamed8687/MindPole/blob/main/results/demo.mp4)
