@@ -6,7 +6,7 @@
 
 ### Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atef-mohamed-814b8b348/) [![TryHackMe](https://img.shields.io/badge/TryHackMe-B91C1C?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/ATEF.x.0.1) [![Instagram](https://img.shields.io/badge/Instagram-C13584?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/atef_mohamed_ff/) [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/share/1Def935Hsw/)
+[![LinkedIn](./social/linkedin.svg)](https://www.linkedin.com/in/atef-mohamed-814b8b348/) [![TryHackMe](./social/tryhackme.svg)](https://tryhackme.com/p/ATEF.x.0.1) [![Instagram](./social/instagram.svg)](https://www.instagram.com/atef_mohamed_ff/) [![Facebook](./social/facebook.svg)](https://www.facebook.com/share/1Def935Hsw/)
 
 ### My cybersecurity and development toolkit
 
